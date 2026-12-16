@@ -21,7 +21,7 @@ export class AppErrorBoundary extends Component<Props, State> {
       <main className="runtime-error" role="alert">
         <p>화면을 불러오는 중 오류가 발생했습니다.</p>
         <h1>{this.state.error.message}</h1>
-        <button type="button" className="button button--primary" onClick={() => window.location.assign('/')}>
+        <button type="button" className="button button--primary" onClick={() => window.location.assign(import.meta.env.BASE_URL)}>
           메인으로 돌아가기
         </button>
       </main>
